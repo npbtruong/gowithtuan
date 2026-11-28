@@ -6,5 +6,6 @@ import (
 
 func main() {
 	//waitgroup.WaitGroup()
-	channel.Channel()
+	//channel.Channel()
+	channel.ChannelBuffer()
 }
