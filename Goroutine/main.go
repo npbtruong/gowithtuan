@@ -1,11 +1,10 @@
 package main
 
-import (
-	"go/goroutine/channel"
-)
+import "go/goroutine/channelwaitgroup"
 
 func main() {
 	//waitgroup.WaitGroup()
 	//channel.Channel()
-	channel.ChannelBuffer()
+	//channel.ChannelBuffer()
+	channelwaitgroup.Channelwaitgroup()
 }
