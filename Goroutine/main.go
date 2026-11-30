@@ -6,5 +6,6 @@ func main() {
 	//waitgroup.WaitGroup()
 	//channel.Channel()
 	//channel.ChannelBuffer()
-	channelwaitgroup.Channelwaitgroup()
+	//channelwaitgroup.Channelwaitgroup()
+	channelwaitgroup.Select()
 }
