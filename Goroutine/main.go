@@ -1,6 +1,8 @@
 package main
 
-import "go/goroutine/context"
+import (
+	"go/goroutine/mutex"
+)
 
 func main() {
 	//waitgroup.WaitGroup()
@@ -9,5 +11,6 @@ func main() {
 	//channelwaitgroup.Channelwaitgroup()
 	//channelwaitgroup.Select()
 	//context.Ctx()
-	context.ContextChannel()
+	//context.ContextChannel()
+	mutex.Mutex()
 }
