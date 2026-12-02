@@ -1,7 +1,8 @@
 package main
 
 import (
-	gomaxprocs "go/goroutine/Gomaxprocs"
+	"go/goroutine/gomaxprocs"
+	"go/goroutine/mutex"
 )
 
 func main() {
@@ -12,6 +13,6 @@ func main() {
 	//channelwaitgroup.Select()
 	//context.Ctx()
 	//context.ContextChannel()
-	//mutex.Mutex()
+	mutex.Mutex()
 	gomaxprocs.Gomaxprocs()
 }
